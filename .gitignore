@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Secrets and local config
+.env
+.env.*
+!.env.example
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local build artifacts
+dist/
+*.log

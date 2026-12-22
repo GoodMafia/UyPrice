@@ -1,0 +1,56 @@
+{
+  "kind": "historical replay, not new collection",
+  "split": {
+    "OLX": {
+      "baseline_rows": 1068,
+      "later_rows": 320,
+      "full_archive_rows": 1388,
+      "cutoff": "2026-12-18T00:36:40+00:00",
+      "baseline_pages": 70,
+      "later_pages": 27
+    },
+    "Qayoda": {
+      "baseline_rows": 592,
+      "later_rows": 213,
+      "full_archive_rows": 805,
+      "cutoff": "2026-12-18T00:36:45+00:00",
+      "baseline_pages": 30,
+      "later_pages": 10
+    },
+    "Uytoping": {
+      "baseline_rows": 541,
+      "later_rows": 226,
+      "full_archive_rows": 767,
+      "cutoff": "2026-12-17T15:36:28+00:00",
+      "baseline_pages": 11,
+      "later_pages": 4
+    }
+  },
+  "baseline_cleaned": {
+    "source_counts": {
+      "OLX": 2761,
+      "Uytoping": 772,
+      "Qayoda": 2462
+    },
+    "mixed": 5697
+  },
+  "after_cleaned": {
+    "source_counts": {
+      "OLX": 3003,
+      "Uytoping": 800,
+      "Qayoda": 2628
+    },
+    "mixed": 6087
+  },
+  "full_archive_rows_recovered": true,
+  "stages_seconds": {
+    "reconcile.py": 0.23,
+    "study.py": 16.72,
+    "details.py": 4.41,
+    "rebuild_geo.py": 1.58,
+    "geo.py": 1.36,
+    "audit_coverage.py": 2.85,
+    "build.py": 4.69,
+    "verify.py": 6.65
+  }
+}

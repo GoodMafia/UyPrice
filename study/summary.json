@@ -1,0 +1,205 @@
+{
+  "seed": 20261217,
+  "metrics": {
+    "olx": {
+      "n": 397,
+      "mdape": 13.87,
+      "mae": 22162.41,
+      "under20": 64.48
+    },
+    "pool": {
+      "n": 397,
+      "mdape": 14.71,
+      "mae": 22519.5,
+      "under20": 62.47
+    },
+    "olx_q": {
+      "n": 397,
+      "mdape": 14.56,
+      "mae": 22457.72,
+      "under20": 63.73
+    },
+    "olx_u": {
+      "n": 397,
+      "mdape": 13.98,
+      "mae": 22434.21,
+      "under20": 62.97
+    },
+    "olx_common": {
+      "n": 397,
+      "mdape": 15.98,
+      "mae": 23613.21,
+      "under20": 58.94
+    },
+    "pool_common": {
+      "n": 397,
+      "mdape": 15.62,
+      "mae": 23836.66,
+      "under20": 57.68
+    },
+    "olx_dist": {
+      "n": 397,
+      "mdape": 13.88,
+      "mae": 22259.56,
+      "under20": 64.74
+    },
+    "olx_nodistrict": {
+      "n": 397,
+      "mdape": 16.06,
+      "mae": 23451.19,
+      "under20": 59.95
+    },
+    "olx_onlydistance": {
+      "n": 397,
+      "mdape": 15.87,
+      "mae": 23515.69,
+      "under20": 60.2
+    },
+    "pool_nosource": {
+      "n": 397,
+      "mdape": 14.89,
+      "mae": 22519.13,
+      "under20": 62.97
+    },
+    "pool_nodistrict": {
+      "n": 397,
+      "mdape": 16.04,
+      "mae": 23516.29,
+      "under20": 59.45
+    },
+    "olx_rf": {
+      "n": 397,
+      "mdape": 15.99,
+      "mae": 23772.9,
+      "under20": 61.71
+    },
+    "olx_xgb": {
+      "n": 397,
+      "mdape": 15.2,
+      "mae": 22766.09,
+      "under20": 59.19
+    },
+    "olx_cat": {
+      "n": 397,
+      "mdape": 14.55,
+      "mae": 21700.96,
+      "under20": 67.0
+    },
+    "pool_rf": {
+      "n": 397,
+      "mdape": 13.7,
+      "mae": 21215.71,
+      "under20": 66.25
+    },
+    "pool_xgb": {
+      "n": 397,
+      "mdape": 13.38,
+      "mae": 20673.88,
+      "under20": 66.25
+    },
+    "pool_cat": {
+      "n": 397,
+      "mdape": 13.25,
+      "mae": 19405.28,
+      "under20": 67.76
+    }
+  },
+  "other_all": {
+    "rf": {
+      "n": 3276,
+      "mdape": 13.93,
+      "mae": 24314.69,
+      "under20": 63.95
+    },
+    "xgb": {
+      "n": 3276,
+      "mdape": 13.2,
+      "mae": 23319.88,
+      "under20": 65.9
+    },
+    "cat": {
+      "n": 3276,
+      "mdape": 13.27,
+      "mae": 23286.87,
+      "under20": 65.26
+    }
+  },
+  "by_fold": [
+    [
+      1,
+      77,
+      16.5,
+      16.62
+    ],
+    [
+      2,
+      74,
+      10.46,
+      12.5
+    ],
+    [
+      3,
+      83,
+      16.72,
+      17.58
+    ],
+    [
+      4,
+      74,
+      15.68,
+      13.35
+    ],
+    [
+      5,
+      89,
+      12.12,
+      14.65
+    ]
+  ],
+  "profiles": 3016,
+  "olx_profiles": 389,
+  "better": 203,
+  "worse": 194,
+  "paired_interval": [
+    -0.708,
+    0.86,
+    2.421
+  ],
+  "cat_minus_linear_interval": [
+    -3.491,
+    -1.776,
+    -0.126
+  ],
+  "cat_wins": 10,
+  "cat_splits": 10,
+  "cat_median_gap": -2.0505,
+  "cat_old_vs_new": [
+    -2.934,
+    -1.371,
+    0.2
+  ],
+  "cat_better": 246,
+  "delta_pp": 0.8392,
+  "n_worse_splits": 50,
+  "n_better_splits": 0,
+  "repeat_delta": [
+    0.0259,
+    0.5444,
+    1.2106,
+    1.6768,
+    2.2288
+  ],
+  "repeat_medians": [
+    13.786,
+    14.979
+  ],
+  "broad_scores": [
+    14.63,
+    15.53
+  ],
+  "geo_unique": 69,
+  "geo_rows": 408,
+  "geo_cross": 70,
+  "district_rank_correlation": 0.776,
+  "raw_above40": 54
+}

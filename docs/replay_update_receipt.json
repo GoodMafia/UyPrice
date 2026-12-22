@@ -1,0 +1,60 @@
+{
+  "finished_utc": "2026-12-18T01:11:06.343918+00:00",
+  "captures": [
+    {
+      "source": "OLX",
+      "archive_before": 1068,
+      "incoming_rows": 320,
+      "observed_newer_page": 320,
+      "new_ids": 320,
+      "revised_existing_rows": 0,
+      "archive_after": 1388,
+      "successful_capture_before": "2026-12-18T00:36:40+00:00",
+      "successful_capture_after": "2026-12-18T00:39:38+00:00"
+    },
+    {
+      "source": "Qayoda",
+      "archive_before": 592,
+      "incoming_rows": 213,
+      "observed_newer_page": 213,
+      "new_ids": 213,
+      "revised_existing_rows": 0,
+      "archive_after": 805,
+      "successful_capture_before": "2026-12-18T00:36:45+00:00",
+      "successful_capture_after": "2026-12-18T00:41:32+00:00"
+    },
+    {
+      "source": "Uytoping",
+      "archive_before": 541,
+      "incoming_rows": 226,
+      "observed_newer_page": 226,
+      "new_ids": 226,
+      "revised_existing_rows": 0,
+      "archive_after": 767,
+      "successful_capture_before": "2026-12-17T15:36:28+00:00",
+      "successful_capture_after": "2026-12-17T15:36:55+00:00"
+    }
+  ],
+  "stages_seconds": {
+    "reconcile.py": 0.23,
+    "study.py": 16.72,
+    "details.py": 4.41,
+    "rebuild_geo.py": 1.58,
+    "geo.py": 1.36,
+    "audit_coverage.py": 2.85,
+    "build.py": 4.69,
+    "verify.py": 6.65
+  },
+  "previous_saved_release_counts": {
+    "OLX": 2761,
+    "Uytoping": 772,
+    "Qayoda": 2462
+  },
+  "new_release_counts": {
+    "OLX": 3003,
+    "Uytoping": 800,
+    "Qayoda": 2628
+  },
+  "mixed_count": 6087,
+  "note": "Counts compare saved releases. Archived offers can be unavailable. Successful files must still be reviewed for data and model quality."
+}
