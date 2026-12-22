@@ -50,6 +50,23 @@ The build script generates the browser-ready outputs from the source files. See 
 | `UyPrice_lab.ipynb` | Exploratory / educational notebook |
 | `COVERAGE.md`, `GEO_NOTES.md` | Coverage, geographic methods, and limitations |
 
+## Author and My Contribution
+
+**Daniil Makagonov**  
+Student interested in Data Science, Machine Learning, and Applied Statistics.
+
+I started UyPrice to investigate whether machine learning could estimate apartment prices in Tashkent using real-world housing listings.
+
+My contributions included:
+
+- **Project concept:** Developed the original idea, defined the project's objectives, and decided which features the application should include.
+- **Data collection and analysis:** Collected housing listings from multiple sources, examined the resulting datasets, and investigated inconsistencies in the available information.
+- **Model comparison:** Compared different machine learning approaches, examined their predictions, and evaluated which methods produced more reliable results.
+- **Testing and validation:** Tested the application, checked prediction outputs, identified unexpected behavior, and guided subsequent improvements.
+- **AI-assisted implementation:** Used AI tools to accelerate parts of the implementation, including frontend development, debugging, and routine coding tasks. I remained responsible for the project's direction, data analysis, model comparisons, and evaluation of results.
+
+One of the most important lessons I learned was that a model's predictions are only as useful as the data and evaluation methods behind them. Working with real housing listings made me pay closer attention to data quality, prediction errors, and the limitations of machine learning in practical applications.
+
 ## Project context
 
 UyPrice was developed as a hands-on exploration of the full data science workflow: working with imperfect real-world data, evaluating predictive models, and turning the results into a usable interface. The project is intended for learning and exploration, not financial or real-estate decision-making.
